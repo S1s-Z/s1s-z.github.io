@@ -3,7 +3,7 @@ title:          "MMICL: Empowering Vision-Language Model with Multi-Modal In-Con
 date:           2024-03-20 00:01:00 +0800
 selected:       true
 pub:            "ICLR"
-pub_date:       "2024 (* indicates co-first authors)"
+pub_date:       "2024 (* indicates co-first authors), cited by NVIDIA's VILA, etc 🔍"
 
   
 cover:          assets/images/covers/mmicl2.png
