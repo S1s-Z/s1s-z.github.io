@@ -19,7 +19,7 @@ authors:
   - Wenjuan Han
   - Baobao Chang
 links:
-  Paper: https://arxiv.org/abs/2309.07915
+  Paper: https://arxiv.org/pdf/2309.07915
   Code: https://github.com/HaozheZhao/MIC
   量子位: https://mp.weixin.qq.com/s/L9JfoDxOLcpen2PxBZ4YTw
 ---
