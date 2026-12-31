@@ -17,7 +17,7 @@ authors:
   - Baobao Chang
   - Maosong Sun 
 links:
-  Paper: https://arxiv.org/abs/2510.05608
+  Paper: https://arxiv.org/pdf/2510.05608
   Code: https://github.com/S1s-Z/EAGLET
   Twitter by Rohan Paul: https://x.com/rohanpaul_ai/status/1977883550180393286
 ---

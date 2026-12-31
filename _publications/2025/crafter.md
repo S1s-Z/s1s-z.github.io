@@ -18,7 +18,7 @@ authors:
   - Maosong Sun
   - Minjia Zhang
 links:
-  Paper: https://arxiv.org/abs/2605.30611
+  Paper: https://arxiv.org/pdf/2605.30611
   Code: https://github.com/HaozheZhao/Crafter
   Daily Papers: https://huggingface.co/papers/2605.30611
   Twitter by AK: https://x.com/_akhaliq/status/2061835314599993392

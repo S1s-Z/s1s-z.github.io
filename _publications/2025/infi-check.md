@@ -17,7 +17,7 @@ authors:
   - Fanchao Qi
   - Maosong Sun 
 links:
-  Paper: https://arxiv.org/abs/2601.06666
+  Paper: https://arxiv.org/pdf/2601.06666
   Code: https://github.com/Phosphor-Bai/InFi-Check
 
 ---

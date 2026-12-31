@@ -22,7 +22,7 @@ authors:
   - Minjia Zhang
   - Maosong Sun
 links:
-  Paper: https://arxiv.org/abs/2604.27660
+  Paper: https://arxiv.org/pdf/2604.27660
   Code: https://github.com/S1s-Z/Ctx2Skill
   Daily Papers: https://huggingface.co/papers/2604.27660
   Twitter by AK: https://x.com/_akhaliq/status/2051709659115872311

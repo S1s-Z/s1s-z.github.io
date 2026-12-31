@@ -16,5 +16,5 @@ authors:
   - Qingyan Guo
   - Baobao Chang 
 links:
-  Paper: https://arxiv.org/abs/2409.14469
+  Paper: https://arxiv.org/pdf/2409.14469
 ---

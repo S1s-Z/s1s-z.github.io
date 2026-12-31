@@ -19,7 +19,7 @@ authors:
   - Fanchao Qi
   - Maosong Sun 
 links:
-  Paper: https://arxiv.org/abs/2512.14244
+  Paper: https://arxiv.org/pdf/2512.14244
   Code: https://github.com/DeepLangAI/LingoEDU
   央视网: https://city.news.cctv.com/2026/01/27/VIDEjXET69XnS4QslQWk2VuQ260127.shtml?12121=
   量子位: https://mp.weixin.qq.com/s/JzNu6CDrjOhPw_6783ymZg

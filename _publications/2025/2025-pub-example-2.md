@@ -23,6 +23,6 @@ authors:
   - Baobao Chang
   - Maosong Sun
 links:
-  Paper: https://arxiv.org/abs/2502.07340
+  Paper: https://arxiv.org/pdf/2502.07340
   Code: https://github.com/S1s-Z/NOVA
 ---

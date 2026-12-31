@@ -16,7 +16,7 @@ authors:
   - Fanchao Qi
   - Maosong Sun 
 links:
-  Paper: https://arxiv.org/abs/2511.18743
+  Paper: https://arxiv.org/pdf/2511.18743
   Code: https://github.com/Weizhena/Deep-Research-skills
   Demo: https://research.deeplang.net/
 
