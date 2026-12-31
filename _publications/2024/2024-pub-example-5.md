@@ -16,6 +16,6 @@ authors:
   - Minjia Zhang
   - Baobao Chang
 links:
-  Paper: https://arxiv.org/abs/2411.14279
+  Paper: https://arxiv.org/pdf/2411.14279
   Code: https://github.com/HaozheZhao/LACING
 ---
