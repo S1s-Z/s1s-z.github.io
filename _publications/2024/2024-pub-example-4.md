@@ -16,6 +16,6 @@ authors:
   - Kaikai An
   - Baobao Chang
 links:
-  Paper: https://arxiv.org/abs/2404.08491
+  Paper: https://arxiv.org/pdf/2404.08491
   Code: https://github.com/HaozheZhao/ALSACE
 ---
