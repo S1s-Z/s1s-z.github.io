@@ -13,6 +13,6 @@ authors:
   - Baobao Chang
 
 links:
-  Paper: https://arxiv.org/abs/2307.00866
+  Paper: https://arxiv.org/pdf/2307.00866
   Code: https://github.com/S1s-Z/QUEEN
 ---
