@@ -19,7 +19,7 @@ authors:
   - Baobao Chang
   - Maosong Sun
 links:
-  Paper: https://arxiv.org/abs/2410.15633
+  Paper: https://arxiv.org/pdf/2410.15633
   Code: https://github.com/S1s-Z/GATEAU
   Twitter by Rohan Paul: https://x.com/rohanpaul_ai/status/1857945825529462843
 ---
