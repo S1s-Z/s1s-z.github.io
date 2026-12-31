@@ -23,6 +23,6 @@ authors:
   - Baobao Chang
   - Maosong Sun
 links:
-  Paper: https://arxiv.org/abs/2505.16483
+  Paper: https://arxiv.org/pdf/2505.16483
   Code: https://github.com/S1s-Z/CANOE
 ---
