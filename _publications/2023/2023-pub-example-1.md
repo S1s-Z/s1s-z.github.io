@@ -19,7 +19,7 @@ authors:
   - Fei Huang
   - Yongbin Li
 links:
-  Paper: https://arxiv.org/abs/2305.13040
+  Paper: https://arxiv.org/pdf/2305.13040
   Code: https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/spokenwoz
   Leaderboard: https://spokenwoz.github.io/
 ---
